@@ -1,0 +1,5 @@
+Model,accuracy,roc_auc
+LogisticRegression,1.0,1.0
+DecisionTree,0.6977,0.6977633228436819
+RandomForest,0.8994,0.9688226295710848
+XGBoost,0.9259,0.9828503623797795
